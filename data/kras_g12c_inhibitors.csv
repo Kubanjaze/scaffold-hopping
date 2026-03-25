@@ -1,0 +1,5 @@
+compound_name,smiles,ic50_nm,pic50
+sotorasib,C[C@H]1CN(CCN1C(=O)C=C)c1nc(c2ccc(F)cc2F)c(C(=O)N2CCC[C@@H]2C)s1,0.18,9.74
+adagrasib,CN1CCC[C@@H]1COc1nc(N2CC[C@@H]3CCCC[C@H]3C2)ncc1-c1ccc2c(c1)C(=O)NN2,0.63,9.20
+divarasib,C[C@H]1CN(CCN1C(=O)/C=C/C#N)c1nc(Oc2ccc(F)cc2)c(-c2cnc3ccc(N4CCN(C)CC4)cc3n2)s1,0.0029,11.54
+olomorasib,C=CC(=O)N1CCN2[C@H](C1)Cc1cc(-c3ccc4sccc4n3)ccc1O2,0.61,9.21
