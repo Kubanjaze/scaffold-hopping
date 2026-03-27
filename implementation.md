@@ -86,6 +86,15 @@ scaffold-hopping/
 
 ---
 
+## Key Concepts
+- **Scaffold hopping**: Identifying structurally distinct compounds (different Murcko scaffolds) that maintain or improve biological activity relative to a query
+- **Murcko scaffold diversity filter**: `MurckoScaffold.GetScaffoldForMol` extracts canonical scaffolds; only candidates with scaffolds different from the query are considered
+- **Hop score formula**: `hop_score = pIC50_candidate - pIC50_query - lambda * tanimoto` balances potency gain against structural similarity
+- **ECFP4 Tanimoto similarity**: Morgan fingerprints (radius=2, nBits=2048) with `rdFingerprintGenerator.GetMorganGenerator` (new RDKit API, avoids deprecation warnings)
+- **Activity-similarity tradeoff**: Scatter visualization with Tanimoto on x-axis and pIC50 on y-axis highlights the ideal hop region (low similarity, high activity)
+
+---
+
 ## 3. Scoring Formula
 
 ### Scaffold Hop Score
